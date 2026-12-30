@@ -99,6 +99,7 @@ Jogar com outras pessoas em rede local, com controle e no Linux/Steam Deck ainda
 - **Só a versão Steam.** A versão do Battle.net guarda os arquivos de outra forma, e o programa não consegue ler.
 - **As cenas de corte** foram gravadas em 16:9, então aparecem inteiras, sem preencher as laterais.
 - **A tela de personagens em 21:9** tem uma faixa escura de cada lado, porque o cenário do menu acaba ali.
+- **As telas de carregamento** podem mostrar por um instante o cenário ainda incompleto, porque algumas coberturas pretas do jogo são puladas junto com as barras. Uma correção está em teste.
 - **O mouse** pode não chegar até a borda da tela. Esse limite fica dentro do programa do jogo, que o mod não altera.
 - **Com controle**, a imagem e os inimigos mudam, mas os painéis ficam na posição original.
 - **Um mod por vez.** O jogo carrega um único mod, então este não funciona junto com outros.

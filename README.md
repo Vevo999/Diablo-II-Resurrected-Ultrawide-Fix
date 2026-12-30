@@ -99,6 +99,7 @@ Playing with several people over a local network, playing with a controller, and
 - **Steam version only.** The Battle.net version stores its files in another way, and the program doesn't read it.
 - **Cutscenes** were recorded in 16:9, so they are shown whole, without filling the sides.
 - **The character screen in 21:9** has a dark strip at each side, because the menu scenery ends there.
+- **Loading screens** may briefly show the scene before it is ready, because some of the game's plain black covers are skipped along with the bars. A fix is being tested.
 - **The mouse** may not reach the very edge of the screen. That limit is inside the game program, which this mod does not change.
 - **With a controller**, the picture and enemies change, but the panels keep their original position.
 - **One mod at a time.** The game loads a single mod, so this one does not combine with others.
