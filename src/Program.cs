@@ -17,7 +17,7 @@ using Microsoft.Win32;
 
 [assembly: AssemblyTitle("D2R Ultrawide Fix")]
 [assembly: AssemblyDescription("Unofficial ultrawide mod for offline play")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.0.1.0")]
 
 public static class Pc
 {

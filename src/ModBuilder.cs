@@ -7,7 +7,7 @@ using System.Text;
 public static class ModBuilder
 {
     // Raise this when the generated files change, so installed mods are rebuilt.
-    public const string Version = "1.0.0";
+    public const string Version = "1.0.1";
     // The game build the mod was made for and tested with: Steam 3.4.95041.
     public const string KnownBuild = "dcdf5a6b329dd2dc41357f3a03d5d824";
     const string Marker = "ultrawide-fix.txt";
@@ -51,6 +51,11 @@ public static class ModBuilder
         }
         return t;
     }
+
+    // Loading covers: the game's are pure black, so the shader edit would skip them and show the scene half loaded.
+    // This near-black one is drawn together with each original and is wide enough for 32:9.
+    const string NearBlack = "\"color\": [ 0.03, 0.03, 0.03, 1.0 ]";
+    const string Cover = "\"type\": \"RectangleWidget\", \"name\": \"UltrawideCobertura\", \"fields\": { \"anchor\": { \"x\": 0.5 }, \"rect\": { \"x\": -3900, \"y\": -60, \"width\": 7800, \"height\": 2280 }, " + NearBlack + " } }";
 
     // Everything the mod contains, as path -> bytes.
     public static Dictionary<string, byte[]> Generate(GameStorage game, bool wide32, Level level)
@@ -98,6 +103,20 @@ public static class ModBuilder
         string camera = "\"type\": \"Camera3DWidget\", \"name\": \"Act1Camera\",";
         if (!wide32) { menu.Add(camera); menu.Add(MenuStrips(2280) + camera); }
         Layout(o, game, "mainmenupanelhd.json", menu.ToArray());
+
+        string catcher = "\"type\": \"ClickCatcherWidget\", \"name\": \"catcher\",", loading = "\"type\": \"ClickCatcherWidget\", \"name\": \"LoadingClickCatcher\",", glow = "\"type\": \"AnimatedImageWidget\", \"name\": \"FullGlow\",";
+        Layout(o, game, "charactercreatepanelhd.json",
+            "\"anchor\": { \"x\": -0.5 },", "\"anchor\": { \"x\": -0.5 }, " + NearBlack + ",",
+            catcher, Cover + ", { " + catcher);
+        Layout(o, game, "mainmenuloadingpanelhd.json",
+            "\"fitToScreen\": true,", "\"fitToScreen\": true, " + NearBlack + ",",
+            loading, Cover + ", { " + loading);
+        Layout(o, game, "loadscreenpanelhd.json",
+            "\"fitToScreen\": true,", "\"fitToScreen\": true, " + NearBlack + ",",
+            "\"name\": \"LoadBackground\",", "\"name\": \"LoadBackground\", \"children\": [ { " + Cover + " ],");
+        Layout(o, game, "titlescreenpanelhd.json",
+            "\"name\": \"LoadingScreen\",\r\n            \"fields\": {", "\"name\": \"LoadingScreen\",\r\n            \"fields\": { " + NearBlack + ",",
+            glow, Cover + ", { " + glow);
 
         // Saves go to their own folder, so the characters of the unmodified game are never opened by the mod.
         o["modinfo.json"] = Encoding.ASCII.GetBytes("{\"name\":\"" + Name(wide32, level) + "\",\"savepath\":\"ultrawide/\"}");

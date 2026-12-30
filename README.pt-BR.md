@@ -8,6 +8,8 @@ Um mod não oficial que faz o Diablo II: Resurrected ocupar toda a tela em **21:
 
 ## ⬇️ [Baixar D2R-Ultrawide.zip](https://github.com/Vevo999/Diablo-II-Resurrected-Ultrawide-Fix/raw/main/download/D2R-Ultrawide.zip)
 
+<sub>Versão 1.0.1</sub>
+
 Você precisa da **versão Steam** do jogo no Windows. [Como instalar](#instalação)
 
 > [!CAUTION]
@@ -39,6 +41,8 @@ Você precisa da **versão Steam** do jogo no Windows. [Como instalar](#instala�
 Abra o jogo sempre pelo `D2R-Ultrawide.exe` quando quiser usar o mod. Se abrir direto pela Steam, o jogo roda original, sem o mod.
 
 **O Windows pode mostrar uma tela azul dizendo que protegeu o computador**, porque o programa não tem assinatura digital paga. Se você baixou desta página e quer continuar, clique em **Mais informações > Executar assim mesmo**. O [código-fonte](src) está aqui, e você pode [gerar o programa você mesmo](#gerar-o-programa-você-mesmo).
+
+Já usa a versão 1.0.0? Baixe de novo e abra o programa novo. Ele atualiza o mod quando você clica em Jogar.
 
 ### Seus personagens
 
@@ -99,7 +103,6 @@ Jogar com outras pessoas em rede local, com controle e no Linux/Steam Deck ainda
 - **Só a versão Steam.** A versão do Battle.net guarda os arquivos de outra forma, e o programa não consegue ler.
 - **As cenas de corte** foram gravadas em 16:9, então aparecem inteiras, sem preencher as laterais.
 - **A tela de personagens em 21:9** tem uma faixa escura de cada lado, porque o cenário do menu acaba ali.
-- **As telas de carregamento** podem mostrar por um instante o cenário ainda incompleto, porque algumas coberturas pretas do jogo são puladas junto com as barras. Uma correção está em teste.
 - **O mouse** pode não chegar até a borda da tela. Esse limite fica dentro do programa do jogo, que o mod não altera.
 - **Com controle**, a imagem e os inimigos mudam, mas os painéis ficam na posição original.
 - **Um mod por vez.** O jogo carrega um único mod, então este não funciona junto com outros.

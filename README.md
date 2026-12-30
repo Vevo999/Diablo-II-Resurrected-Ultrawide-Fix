@@ -8,6 +8,8 @@ An unofficial mod that makes Diablo II: Resurrected fill **21:9** and **32:9** s
 
 ## ⬇️ [Download D2R-Ultrawide.zip](https://github.com/Vevo999/Diablo-II-Resurrected-Ultrawide-Fix/raw/main/download/D2R-Ultrawide.zip)
 
+<sub>Version 1.0.1</sub>
+
 You need the **Steam version** of the game on Windows. [How to install](#install)
 
 > [!CAUTION]
@@ -39,6 +41,8 @@ You need the **Steam version** of the game on Windows. [How to install](#install
 Always start the game with `D2R-Ultrawide.exe` when you want the mod. Starting it from Steam as usual runs the original game, without the mod.
 
 **Windows may show a blue "Windows protected your PC" screen**, because the program has no paid digital signature. If you downloaded it from this page and want to go on, click **More info > Run anyway**. The [source code](src) is here, and you can [build it yourself](#build-it-yourself).
+
+Already using version 1.0.0? Download it again and open the new program. It updates the mod when you click Play.
 
 ### Your characters
 
@@ -99,7 +103,6 @@ Playing with several people over a local network, playing with a controller, and
 - **Steam version only.** The Battle.net version stores its files in another way, and the program doesn't read it.
 - **Cutscenes** were recorded in 16:9, so they are shown whole, without filling the sides.
 - **The character screen in 21:9** has a dark strip at each side, because the menu scenery ends there.
-- **Loading screens** may briefly show the scene before it is ready, because some of the game's plain black covers are skipped along with the bars. A fix is being tested.
 - **The mouse** may not reach the very edge of the screen. That limit is inside the game program, which this mod does not change.
 - **With a controller**, the picture and enemies change, but the panels keep their original position.
 - **One mod at a time.** The game loads a single mod, so this one does not combine with others.
