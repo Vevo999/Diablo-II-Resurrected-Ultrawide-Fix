@@ -94,7 +94,7 @@ To change the level, close the game, open the program again and choose another o
 | More aggressive level | Played in the game, on the same PC |
 | Brutal level, 21:9 | **Confirmed in the game**, on the same PC |
 | 32:9 | **Not tested in the game** |
-| This download | New. The mod files it makes were compared with the ones used on the test PC |
+| This download (1.0.1) | **Confirmed**: it prepared the mod and started the game, on the same PC |
 
 Playing with several people over a local network, playing with a controller, and Linux/Steam Deck have not been tested.
 

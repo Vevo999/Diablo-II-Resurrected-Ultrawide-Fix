@@ -94,7 +94,7 @@ Para mudar de nível, feche o jogo, abra o programa de novo e escolha outro. Tod
 | Nível Mais agressivos | Jogado no mesmo PC |
 | Nível Brutais, 21:9 | **Confirmado no jogo**, no mesmo PC |
 | 32:9 | **Não testado no jogo** |
-| Este download | Novo. Os arquivos que ele gera foram comparados com os usados no PC de teste |
+| Este download (1.0.1) | **Confirmado**: preparou o mod e abriu o jogo, no mesmo PC |
 
 Jogar com outras pessoas em rede local, com controle e no Linux/Steam Deck ainda não foi testado.
 
